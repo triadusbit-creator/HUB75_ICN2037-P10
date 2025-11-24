@@ -1,0 +1,185 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "PlatformIO: Build",
+			"type": "shell",
+			"command": "platformio",
+			"args": [
+				"run"
+			],
+			"problemMatcher": [
+				"$platformio"
+			],
+			"group": "build"
+		},
+		{
+			"label": "PlatformIO Upload",
+			"type": "shell",
+			"command": "C:\\Users\\triad\\.platformio\\penv\\Scripts\\platformio.exe",
+			"args": [
+				"run",
+				"--target",
+				"upload",
+				"--upload-port",
+				"COM3"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Upload with new pinout",
+			"type": "shell",
+			"command": "C:\\Users\\triad\\.platformio\\penv\\Scripts\\platformio.exe",
+			"args": [
+				"run",
+				"--target",
+				"upload",
+				"--upload-port",
+				"COM3"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Upload row_pattern 8",
+			"type": "shell",
+			"command": "C:\\Users\\triad\\.platformio\\penv\\Scripts\\platformio.exe",
+			"args": [
+				"run",
+				"--target",
+				"upload",
+				"--upload-port",
+				"COM3"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Upload ZIGZAG fix",
+			"type": "shell",
+			"command": "C:\\Users\\triad\\.platformio\\penv\\Scripts\\platformio.exe",
+			"args": [
+				"run",
+				"--target",
+				"upload",
+				"--upload-port",
+				"COM3"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Upload row16 BBGGRR",
+			"type": "shell",
+			"command": "C:\\Users\\triad\\.platformio\\penv\\Scripts\\platformio.exe",
+			"args": [
+				"run",
+				"--target",
+				"upload",
+				"--upload-port",
+				"COM3"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Upload 138 decoder",
+			"type": "shell",
+			"command": "C:\\Users\\triad\\.platformio\\penv\\Scripts\\platformio.exe",
+			"args": [
+				"run",
+				"--target",
+				"upload",
+				"--upload-port",
+				"COM3"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Upload scan 1/2",
+			"type": "shell",
+			"command": "C:\\Users\\triad\\.platformio\\penv\\Scripts\\platformio.exe",
+			"args": [
+				"run",
+				"--target",
+				"upload",
+				"--upload-port",
+				"COM3"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Upload ZAGGIZ",
+			"type": "shell",
+			"command": "C:\\Users\\triad\\.platformio\\penv\\Scripts\\platformio.exe",
+			"args": [
+				"run",
+				"--target",
+				"upload",
+				"--upload-port",
+				"COM3"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Upload color fix",
+			"type": "shell",
+			"command": "C:\\Users\\triad\\.platformio\\penv\\Scripts\\platformio.exe",
+			"args": [
+				"run",
+				"--target",
+				"upload",
+				"--upload-port",
+				"COM3"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Upload auto-tester",
+			"type": "shell",
+			"command": "C:\\Users\\triad\\.platformio\\penv\\Scripts\\platformio.exe",
+			"args": [
+				"run",
+				"--target",
+				"upload",
+				"--upload-port",
+				"COM3"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Upload SSR config",
+			"type": "shell",
+			"command": "C:\\Users\\triad\\.platformio\\penv\\Scripts\\platformio.exe",
+			"args": [
+				"run",
+				"--target",
+				"upload",
+				"--upload-port",
+				"COM3"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Upload LINE test",
+			"type": "shell",
+			"command": "C:\\Users\\triad\\.platformio\\penv\\Scripts\\platformio.exe",
+			"args": [
+				"run",
+				"--target",
+				"upload",
+				"--upload-port",
+				"COM3"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
